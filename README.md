@@ -1,5 +1,8 @@
 # OSA -- One-Shot Anything
 
+> **This repository has moved and is archived.** OSA is now **Harnessify**: https://github.com/Kaide-LABS/harnessify
+> The new repository contains this repository's full history plus the earlier stages (LOOPR, multi-loopr), and is licensed under Apache-2.0. Please use it for issues and contributions.
+
 Give OSA **one prompt**. It turns it into a plain-language plan, asks you to confirm **once**, and then runs to
 completion on its own: it researches, writes a spec, builds with one AI model writing and a different one
 reviewing, tests the result like a user would, and hands you a summary you can read without being an engineer. It runs
